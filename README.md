@@ -7,4 +7,5 @@
 - Microstructure generator (Gaussian random field + threshold)
 - 2D pixel-based FEM for k_eff
 - Comparison with Voigt/Reuss/Hashin–Shtrikman bounds
+- ML model predicting k_eff from microstructure features
 
